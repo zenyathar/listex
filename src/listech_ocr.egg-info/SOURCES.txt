@@ -1,0 +1,10 @@
+pyproject.toml
+listech_ocr/__init__.py
+listech_ocr/cli.py
+listech_ocr.egg-info/PKG-INFO
+listech_ocr.egg-info/SOURCES.txt
+listech_ocr.egg-info/dependency_links.txt
+listech_ocr.egg-info/top_level.txt
+listech_ocr/recognizers/__init__.py
+listech_ocr/recognizers/base.py
+listech_ocr/recognizers/pix2tex_adapter.py
