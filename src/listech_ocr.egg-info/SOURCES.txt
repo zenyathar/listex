@@ -5,6 +5,8 @@ listech_ocr.egg-info/PKG-INFO
 listech_ocr.egg-info/SOURCES.txt
 listech_ocr.egg-info/dependency_links.txt
 listech_ocr.egg-info/top_level.txt
+listech_ocr/pipeline/__init__.py
+listech_ocr/pipeline/batch.py
 listech_ocr/recognizers/__init__.py
 listech_ocr/recognizers/base.py
 listech_ocr/recognizers/pix2tex_adapter.py
